@@ -72,3 +72,17 @@ document.addEventListener("DOMContentLoaded", () => {
     if (a && !a.hidden) location.href = a.href;
   });
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
+  const n = +document.body.dataset.n;
+  if (!n || !("serviceWorker" in navigator) || (navigator.connection && navigator.connection.saveData)) return;
+  const limit = todayNo(), have = new Set(CFG.lessons.map(l => l.n)), urls = [];
+  for (const k of [n + 1, n - 1, n + 2, n - 2]) {
+    if (k < 1 || k > limit || !have.has(k)) continue;
+    const p = pad(k);
+    urls.push("lesson_" + p + ".html", "media/" + p + ".jpg", "media/" + p + ".mp3");
+  }
+  const run = () => urls.reduce((chain, u) => chain.then(() => fetch(u).catch(() => {})), Promise.resolve());
+  setTimeout(() => ("requestIdleCallback" in window ? requestIdleCallback(run) : run()), 600);
+});
