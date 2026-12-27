@@ -1,23 +1,36 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>Японский для ленивых</title>
-<style>
-body{margin:0;background:#fff;color:#1b1b1b;font:18px/1.6 system-ui,sans-serif;text-align:center;position:relative}
-main{max-width:1000px;margin:auto;padding:16px;display:grid;gap:8px;min-height:100vh;box-sizing:border-box;align-content:center}
-img{width:100%;max-width:440px;margin:auto} h1{font-size:30px;line-height:1.25;margin:24px 0 4px}
-.jp{font-size:48px;margin:0} .start{font-weight:700}
-button{font:inherit;padding:10px 26px;border:2px solid #1b1b1b;border-radius:40px;background:none;color:inherit;cursor:pointer}
-footer{position:absolute;bottom:6px;left:0;right:0;font-size:12px;color:#707070}
-@media(max-width:759px){
-main{height:100vh;height:100dvh;min-height:0;padding:2dvh 16px 9dvh;gap:3dvh;display:flex;flex-direction:column;justify-content:center;align-items:center}
-img{flex:0 1 auto;min-height:0;height:auto;max-height:40dvh;object-fit:contain} main>div{flex:none}
-.jp{font-size:clamp(32px,6dvh,48px);line-height:1.3} h1{font-size:clamp(22px,4dvh,30px);margin:1.5dvh 0 0}
-p{margin:.8dvh 0} button{padding:6px 22px}}
-@media(min-width:760px){main{grid-template-columns:1fr 1fr;align-items:center;column-gap:32px}}
-@media(min-width:1100px){body{font-size:22px} main{max-width:1300px} img{max-width:600px} .jp{font-size:64px} h1{font-size:40px} footer{font-size:14px}}
-</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#fdfdfd"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")</script></head><body><main>
-<img src="media/0000.jpg" alt="Кот и пёс">
-<div><p class="jp" lang="ja">こんにちは</p>
-<button onclick="const a=document.getElementById('a');a.currentTime=0;a.play()">▶ Слушать</button>
-<audio id="a" src="media/0000.mp3"></audio>
-<h1>Японский для ленивых</h1><p>Одна карточка в день.</p><p class="start">Стартуем 1 января 2027 года.</p><p><b><a style="color:inherit" data-l="hiragana.html" href="hiragana.html">Хирагана</a></b> и <b><a style="color:inherit" data-l="katakana.html" href="katakana.html">Катакана</a></b>: можно учить уже сейчас</p><p><a style="color:inherit" data-l="index.html" href="index.html">К карточке дня →</a></p></div>
-</main><footer>Voice generated with ElevenLabs</footer><script src="site.js"></script></body></html>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Японский для ленивых — о проекте</title>
+<link rel="stylesheet" href="style.css"><style>
+.about main{max-width:640px;text-align:left;padding:12px 20px 8px}
+.about .head{text-align:center;margin-bottom:6px}
+.about .cat{display:block;margin:6px auto;width:auto;max-width:100%;max-height:26vh;object-fit:contain}
+.about .hello{font-size:34px;line-height:1.3;margin:4px 0 0}
+.about h1{font-size:26px;line-height:1.25;margin:12px 0 2px}
+.about .sub{color:#707070;margin:0}
+.about h2{font-size:19px;margin:24px 0 6px;padding-top:14px;border-top:1px solid #ddd}
+.about p{margin:6px 0}
+.about .links a{display:inline-block;margin:6px 10px 0 0;padding:6px 16px;border:1px solid #bbb;border-radius:30px;text-decoration:none}
+.about ol{margin:8px 0;padding-left:22px} .about li{margin:2px 0}
+.about footer{padding:22px 16px 28px}
+</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#fdfdfd"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")</script></head><body class="about"><main>
+<nav class="top"><a data-l="index.html" href="index.html">К карточке дня</a><a data-l="archive.html" href="archive.html">Архив</a></nav>
+<div class="head">
+<img class="cat" src="media/0000.jpg" alt="Кот и пёс">
+<p class="hello" lang="ja">こんにちは</p>
+<button onclick="const a=document.getElementById('a');a.currentTime=0;a.play()">▶ Слушать</button><audio id="a" src="media/0000.mp3"></audio>
+<h1>Японский для ленивых</h1><p class="sub">О проекте</p>
+</div>
+
+<h2>Что это</h2>
+<p>Одна карточка в день: слово, картинка, предложение с озвучкой и разбором по частям. Без спешки и без «надо успеть»: пропустили день, не беда, все карточки лежат в архиве.</p>
+
+<h2>Как это работает</h2>
+<p>Первая карточка выходит 1 января 2027 года, дальше по одной в день. Карточек на сайте: 50.</p><p>Чтобы войти в курс дела заранее, загляните в хирагану и катакану: это короткие видео по пять рядов, они открыты уже сейчас.</p><p class="links"><a data-l="hiragana.html" href="hiragana.html">Хирагана</a><a data-l="katakana.html" href="katakana.html">Катакана</a></p>
+
+<h2>Как поставить на телефон</h2>
+<ol><li>Откройте сайт в Chrome.</li><li>Нажмите ⋮ (три точки справа вверху).</li><li>Выберите «Установить приложение».</li></ol>
+<p>На экране появится значок с котом, а карточки будут открываться как в обычном приложении, даже без интернета.</p>
+
+<h2>Что ещё</h2>
+<p>Без регистрации, рекламы и счётчиков. Озвучка: ElevenLabs. Рисунки созданы с помощью ИИ.</p>
+</main><footer>Обновлено 27.12.2026 · карточек: 50</footer><script src="site.js"></script></body></html>
