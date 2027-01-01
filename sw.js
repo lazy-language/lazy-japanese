@@ -1,4 +1,4 @@
-const BUILD = "20270101125908";
+const BUILD = "20270101130601";
 const PAGES = "pages-" + BUILD;     // меняется с каждой сборкой
 const MEDIA = "media-v1";           // картинки, звук, видео: хранятся постоянно
 const SHELL = ["index.html", "archive.html", "style.css", "site.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "mask-192.png", "mask-512.png", "media/0000.jpg", "media/0000.mp3", "hiragana.html", "katakana.html", "about.html"];
